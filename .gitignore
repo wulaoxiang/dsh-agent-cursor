@@ -1,0 +1,14 @@
+# Python runtime state
+indicator/cursor.pid
+indicator/stop.flag
+indicator/plugin.log
+__pycache__/
+*.py[cod]
+
+# DSH / Node
+node_modules/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
