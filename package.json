@@ -1,0 +1,27 @@
+{
+  "name": "dsh-agent-cursor",
+  "version": "1.0.1",
+  "private": true,
+  "type": "module",
+  "description": "A mint-green cursor halo that shows when DeepSeek Harness is operating your Windows computer.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "indicator",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "AI cursor halo",
+    "description": "Shows a green AI halo around the mouse while the agent is operating the computer, then shows DONE when it stops.",
+    "detail": "docs/DETAIL.md"
+  }
+}

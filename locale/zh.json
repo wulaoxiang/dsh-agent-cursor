@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "AI 操作指示器",
+    "description": "AI 操作电脑时在鼠标位置显示绿色光环，结束时显示 DONE 后消失。",
+    "detail": "docs/DETAIL.md"
+  }
+}
